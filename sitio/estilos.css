@@ -57,6 +57,7 @@ section{padding-block:clamp(48px,7vw,88px)}
 .tres p{margin-top:12px}
 .instalar{background:var(--campo)}
 .guia{margin-top:16px}
+.tres+.guia{margin-top:36px;font-weight:500}
 ol{margin:14px 0 0;padding-left:1.3em;display:grid;gap:10px}
 li::marker{font-weight:700}
 .instalar .mio h3::after{content:"este equipo";margin-left:10px;padding:4px 9px;border-radius:6px;background:var(--cinta);color:#0b2b28;font-size:14px;font-weight:500;vertical-align:middle;white-space:nowrap}
