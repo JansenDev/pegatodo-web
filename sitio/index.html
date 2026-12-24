@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pegatodo · Copia aquí, pega allá</title>
+<meta name="description" content="Programa gratuito que comparte lo que copias entre tu Mac, tu Windows y tu Android, por Wi-Fi o cable USB. Sin cuentas ni servidores.">
+<meta name="theme-color" content="#0F766E">
+<link rel="icon" href="icono.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icono-180.png">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_ES">
+<meta property="og:title" content="Pegatodo">
+<meta property="og:description" content="Copia en un equipo y pega en otro: Mac, Windows y Android.">
+<meta property="og:url" content="https://jansendev.github.io/pegatodo-web/">
+<meta property="og:image" content="https://jansendev.github.io/pegatodo-web/compartir.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;700;800&display=swap">
+<link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+<header class="hero">
+  <nav class="ancho" aria-label="Secciones">
+    <a class="marca" href="#inicio"><img src="icono.svg" alt="" width="36" height="36">Pegatodo</a>
+    <a href="#usar">Cómo se usa</a>
+    <a href="#instalar">Instalar</a>
+    <a href="#privacidad">Privacidad</a>
+  </nav>
+  <div class="ancho portada" id="inicio">
+    <div>
+      <h1>Copia aquí, pega allá</h1>
+      <p class="entrada">Lo que copias en un equipo queda listo para pegar en los demás. Textos e imágenes entre tu Mac, tu Windows y tu Android, por Wi-Fi o por cable USB.</p>
+      <div class="descargas" id="descargas">
+        <a data-so="mac" href="https://github.com/JansenDev/pegatodo-web/releases/latest/download/Pegatodo-Mac.dmg"><b>Mac</b><span data-peso="Pegatodo-Mac.dmg">macOS 13 o posterior</span></a>
+        <a data-so="windows" href="https://github.com/JansenDev/pegatodo-web/releases/latest/download/Pegatodo-Windows.exe"><b>Windows</b><span data-peso="Pegatodo-Windows.exe">Windows 10 u 11</span></a>
+        <a data-so="android" href="https://github.com/JansenDev/pegatodo-web/releases/latest/download/Pegatodo.apk"><b>Android</b><span data-peso="Pegatodo.apk">Android 8 o posterior</span></a>
+      </div>
+      <p class="version" id="version">Gratis, sin cuentas y sin anuncios.</p>
+    </div>
+    <div class="escena">
+      <div class="equipo mac">
+        <div class="pantalla"><div class="nota"><label for="texto">Escribe y mira cómo se pega</label><textarea id="texto" maxlength="70" rows="3" spellcheck="false">La clave del Wi-Fi de casa es girasol-27</textarea></div></div>
+        <i class="base"></i><small>Tu Mac</small>
+      </div>
+      <div class="equipo win">
+        <div class="pantalla"><div class="nota"><p data-copia></p></div></div>
+        <i class="pie"></i><small>Tu Windows</small>
+      </div>
+      <div class="equipo cel">
+        <div class="pantalla"><div class="nota"><p data-copia></p></div></div>
+        <small>Tu Android</small>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main>
+<section class="usar" id="usar"><div class="ancho">
+  <h2>Copiar y pegar, como siempre</h2>
+  <div class="tres">
+    <div><h3>En Mac y Windows</h3><p>Copia con el teclado o el ratón y ya está enviado. Pegatodo vive junto al reloj, donde puedes ver qué equipos están conectados o ponerlo en pausa.</p></div>
+    <div><h3>En Android</h3><p>Lo que llega se pega directamente. Para enviar, copia y toca «Enviar lo copiado» en la notificación o usa «Compartir». Android no permite que una app lea sola lo que copias.</p></div>
+    <div><h3>Con cable</h3><p>¿Sin Wi-Fi? Conecta el celular por USB con la depuración activada. Si a tu computadora le falta la herramienta necesaria, el menú ofrece descargarla de Google.</p></div>
+  </div>
+</div></section>
+
+<section class="instalar" id="instalar"><div class="ancho">
+  <h2>Instálalo en cada equipo</h2>
+  <p class="guia">Al abrirse se encuentran solos en la misma red. Como es un programa gratuito sin firma comercial, tu equipo pedirá confirmar la primera vez.</p>
+  <div class="tres" id="pasos">
+    <div data-so="mac"><h3>Mac</h3><ol><li>Abre el archivo y arrastra Pegatodo a Aplicaciones.</li><li>Ábrelo. Si macOS lo bloquea, ve a Ajustes, Privacidad y seguridad, y pulsa «Abrir igualmente».</li><li>Acepta el acceso a la red local y, si aparece, el permiso para pegar.</li></ol></div>
+    <div data-so="windows"><h3>Windows</h3><ol><li>Abre el instalador.</li><li>Si sale el aviso azul, elige «Más información» y «Ejecutar de todas formas».</li><li>Búscalo junto al reloj. El firewall queda abierto solo para tu red local.</li></ol></div>
+    <div data-so="android"><h3>Android</h3><ol><li>Abre el archivo y permite instalar desde tu navegador.</li><li>Acepta las notificaciones.</li><li>Toca «Recibir con la pantalla apagada» para no perderte nada.</li></ol></div>
+  </div>
+</div></section>
+
+<section class="privacidad" id="privacidad"><div class="ancho dos">
+  <h2>Úsalo en redes de confianza</h2>
+  <div>
+    <p>Lo que copias va directo de un equipo a otro, sin pasar por internet. Pero no hay emparejamiento ni cifrado: <strong>cualquier equipo de la misma red que tenga Pegatodo lo recibe</strong>, y alguien en esa red podría interceptarlo.</p>
+    <p>En el Wi-Fi del trabajo, de un café o de un hotel, ponlo en pausa. Mac y Windows no envían archivos ni las contraseñas que tu gestor marca como privadas.</p>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="ancho">
+  <span>Pegatodo, de JansenDev</span>
+  <a href="https://github.com/JansenDev/pegatodo-web/releases">Todas las versiones</a>
+  <a href="https://jansendev.github.io/apps/">Más programas</a>
+</div></footer>
+<script src="app.js"></script>
+</body>
+</html>
